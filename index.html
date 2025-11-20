@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>melodio.com</title>
+  <link rel="icon" href="cropped_circle_image.png">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1><span class="note-emoji"></span> Material BeatBox <span class="note-emoji"></span></h1>
+    <div id="songBox">
+      <p id="songTitle">Click below to play a random songs</p>
+    </div>
+    <audio id="audioPlayer" controls></audio>
+    <br><br>
+    <button onclick="playRandomSong()">Play</button>&nbsp;&nbsp;&nbsp;
+    <button onclick="playRandomSong()">Next</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

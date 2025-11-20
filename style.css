@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Pacifico&display=swap');
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(360deg, #0e91e2, #f4c5c5 );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-image: url("HD-wallpaper-music-neon-icon-violet-background-neon-symbols-music-creative-neon-icons-music-sign-music-signs-music-icon-music-icons.jpg");
+  background-size: cover;
+  background-position: center;
+ 
+}
+
+.container {
+  text-align: center;
+  width: 400px;
+  margin-top: 100px;
+  margin-bottom: 65px;
+  height: 280px;
+  background: rgb(1, 1, 1);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(244, 54, 199, 0.977);
+  font-family: "Bungee", sans-serif;
+  
+}
+
+.container h1{
+  color: #fc07ba;
+  font-family: 'MV Boli', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  
+}
+
+#songBox {
+  margin: 20px 0;
+  font-size: 20px;
+  color: azure;
+  font-weight: bold;
+  font-family: 'Goudy Old Style', sans-serif;
+
+}
+
+button {
+  padding: 10px 20px;
+  width: 120px;
+  background-color: #07ec0b;
+  color: rgb(18, 17, 17);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #117c07;
+}
+
+audio {
+  width: 100%;
+  max-width: 350px;
+  margin-top: 20px;
+  background-color: #04a897d1;
+  border-radius: 8px;
+}
+.note-emoji {
+  display: inline-block;
+  animation: bounceNote 1s ease-in-out infinite;
+  
+}
+
+/* Make the second emoji delay for a wave effect */
+.note-emoji:last-child {
+  animation-delay: 0.5s;
+  
+}
+
+@keyframes bounceNote {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px) rotate(10deg);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
